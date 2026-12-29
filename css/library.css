@@ -1,0 +1,84 @@
+@font-face{font-family:Fell;src:url(../fonts/im-fell-english-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Fell;src:url(../fonts/im-fell-english-latin-400-italic.woff2);font-style:italic;font-display:swap}
+*{box-sizing:border-box}
+:root{--red:#802e21;--line:#ad8855;--paper:#fcf5e5;scroll-padding-top:5rem}
+body{margin:0;background:radial-gradient(ellipse at top,#fffdf6,transparent 90vh),var(--paper);color:#30231d;font:1.21rem/1.55 Georgia,serif;overflow-wrap:anywhere}
+main,footer{width:min(90%,78rem);margin:auto;text-align:center}
+img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+a{color:var(--red);text-underline-offset:.23em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px;color:#49130c}
+:focus-visible{outline:3px solid #17576d;outline-offset:4px}
+.skip{position:fixed;left:1rem;top:-10rem;background:white;z-index:5;padding:.7rem}
+.skip:focus{top:1rem}
+nav,.links{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.75rem}
+nav{position:sticky;top:0;z-index:3;background:var(--paper);border-bottom:3px double var(--line);gap:clamp(.4rem,3vw,3.5rem);padding:.42rem 0}
+nav a,.links a,footer a{display:inline-flex;align-items:center;min-height:46px;padding:0 .4em;font:1.28rem Fell,serif;text-decoration:none}
+nav a{color:#41261c}
+nav a:hover,nav [aria-current],body:has(#about:target) a[href="#about"],body:has(#verse:target) a[href="#verse"],body:has(#works:target) a[href="#works"],body:has(#contact:target) a[href="#contact"]{color:var(--red);text-decoration:underline}
+h1,h2,h3,blockquote,.calling,.poem,.invitation,.intro{font-family:Fell,Georgia,serif;font-weight:400}
+h1,h2,h3{line-height:1.09;margin:.3em 0}
+h1{font-size:clamp(3.1rem,6vw,5.5rem)}
+h1 em{display:block;color:var(--red)}
+h2{font-size:clamp(2.2rem,4.7vw,4.1rem);margin-bottom:.8em}
+h3,.register h2{font-size:1.8rem;margin:.65em 0 .35em}
+.rubric,aside p{color:var(--red);font:600 .86rem/1.5 Georgia,serif;letter-spacing:.16em;text-transform:uppercase;margin:0}
+.calling{font-size:clamp(1.2rem,2vw,1.65rem);margin:.6em 0 0}
+.front{display:grid;grid-template-columns:45% 55%;align-items:center;padding:clamp(3rem,6vw,6rem) 0}
+.front img{grid-area:1/2/3/3;outline:1px solid var(--line);outline-offset:5px}
+.invitation{max-width:24rem;margin:auto;font-size:1.39rem;line-height:1.36;font-style:italic}
+.links a{padding:.45em .85em;border:1px solid var(--red);color:var(--red)}
+.links a:first-child,.links a:hover{background:var(--red);color:white}
+.links a:first-child:hover{background:#562016}
+section,footer{border-top:3px double var(--line);position:relative;padding:4rem 0}
+section:before,footer:before{content:"✦";position:absolute;top:0;left:50%;transform:translate(-50%,-54%);background:var(--paper);color:var(--red);padding:0 .8em;font-size:1.6rem}
+.author,.poem,.register{display:grid;grid-template-columns:1.2fr 1fr;gap:6%;align-items:center;text-align:left;max-width:65rem;margin:auto}
+.initial{margin-top:0}
+.initial:first-letter{float:left;font:4em/.95 Fell,serif;color:var(--red);padding-right:.05em}
+aside,footer{text-align:center}
+blockquote{font-size:1.6rem;line-height:1.32;font-style:italic;margin:1em .4em}
+.poem{grid-template-columns:42% 1fr;font-size:clamp(1.17rem,2.05vw,1.48rem);line-height:1.34}
+.poem p{margin:0 0 .76em}
+.poem span{display:block;padding-left:1em;text-indent:-1em}
+.intro{max-width:36rem;margin:1rem auto 2rem;font-size:1.42rem;line-height:1.4}
+.shelves{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;text-align:left;margin:3rem auto}
+article{position:relative}
+article a:after{content:"";position:absolute;inset:0}
+article:focus-within,article:hover{outline:1px solid var(--line);outline-offset:8px}
+article p{margin:0;font-size:1.1rem}
+.shelves img,.gold{aspect-ratio:3/2;object-fit:cover;height:auto}
+.gold{display:grid;place-items:center;background:#efdfbc}
+.gold img,#contact img{width:7rem;aspect-ratio:1;margin:auto}
+.tools{padding-top:3rem}
+.register{grid-template-columns:1fr 1.2fr;margin-bottom:2rem}
+.register article{padding:.9rem 0;border-top:1px solid var(--line)}
+.register h2,footer p{margin:0 0 .3em}
+footer{margin-top:4rem;padding:2rem 0}
+footer i{color:var(--red)}
+@media(max-width:1050px){
+ .shelves{grid-template-columns:1fr 1fr}
+ .invitation{padding:0 1rem;font-size:1.22rem}
+ .links a{font-size:1.13rem}
+}
+@media(max-width:850px){
+ .front,.author,.poem,.register{display:flex;flex-direction:column;gap:1.7rem;max-width:35rem;margin:auto}
+ .front{padding:2.5rem 0}
+ .invitation p{margin:0 0 1em}
+ .poem img{width:min(65%,17rem)}
+ .register img{max-width:25rem}
+ nav{gap:.45rem}
+ section{padding:3rem 0}
+}
+@media(max-width:640px){
+ body{font-size:1.1rem}
+ nav{justify-content:space-evenly;gap:0;padding:0}
+ nav a{min-width:44px;justify-content:center;font-size:clamp(1rem,4.5vw,1.2rem);padding:0 .15em}
+ .shelves{grid-template-columns:1fr}
+ .invitation{padding:0}
+ .links{gap:.45rem}
+ .links a{padding:.4em .52em}
+ .intro{font-size:1.25rem}
+ .poem{font-size:clamp(1rem,4.45vw,1.3rem)}
+ footer{margin-top:2.5rem}
+}
+@media(max-height:470px),(max-width:319px){nav{position:static}}
+@media print{nav,.links,.skip,footer a{display:none}section,footer{padding:1rem 0}article,aside,.poem p{break-inside:avoid}body{background:white}}

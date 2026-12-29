@@ -1,415 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mark Baldwin-Smith — poet, coder, and contemplative. Music, writing, and devotional life rooted in the Orthodox tradition.">
-
-  <!-- Open Graph -->
-  <meta property="og:title"       content="Mark Baldwin-Smith">
-  <meta property="og:description" content="Poet, coder, and contemplative. Music, writing, and devotional life rooted in the Orthodox tradition.">
-  <meta property="og:image"       content="images/hero/pilgrim-tree.png">
-  <meta property="og:type"        content="website">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card"        content="summary_large_image">
-  <meta name="twitter:title"       content="Mark Baldwin-Smith">
-  <meta name="twitter:description" content="Poet, coder, and contemplative.">
-  <meta name="twitter:image"       content="images/hero/pilgrim-tree.png">
-
-  <title>Mark Baldwin-Smith</title>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+DW+Pica:ital@0;1&family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet">
-
-  <!-- Preload hero image -->
-  <link rel="preload" href="images/hero/pilgrim-tree.png" as="image">
-
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/navigation.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/biography.css">
-  <link rel="stylesheet" href="css/project-cards.css">
-  <link rel="stylesheet" href="css/featured-poem.css">
-  <link rel="stylesheet" href="css/contact.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/utilities.css">
-  <link rel="stylesheet" href="css/print.css" media="print">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <noscript><style>
-    .site-hero__content--name,
-    .site-hero__content--epithet { opacity: 1 !important; }
-  </style></noscript>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Pilgrim’s Library · Mark Baldwin-Smith</title>
+  <meta name="description" content="Poetry, essays and code by Mark Baldwin-Smith, a Cambridge poet and contemplative. Read Sweet Sophia, explore Scripture in Empyreum or find a prayer for the hour.">
+  <link rel="canonical" href="https://mbaldwinsmith.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Pilgrim’s Library · Mark Baldwin-Smith">
+  <meta property="og:description" content="Poetry, essays and code by Mark Baldwin-Smith, a Cambridge poet and contemplative. Read Sweet Sophia, explore Scripture in Empyreum or find a prayer for the hour.">
+  <meta property="og:url" content="https://mbaldwinsmith.github.io/">
+  <meta property="og:image" content="https://mbaldwinsmith.github.io/images/hero/pilgrim-tree.png">
+  <meta property="og:image:alt" content="A pilgrim beneath a spreading tree crowned by a star">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/library.css">
 </head>
-<body>
-
-  <!-- Hidden SVG noise filter — referenced by hero background -->
-  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;">
-    <defs>
-      <filter id="vellum-noise-filter">
-        <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="4" stitchTiles="stitch"/>
-        <feColorMatrix type="saturate" values="0"/>
-      </filter>
-    </defs>
-  </svg>
-
-  <!-- ══ HERO ══ -->
-  <header class="site-hero" id="home">
-
-    <img class="site-hero__background-image"
-         src="images/hero/vellum-texture-bg.png"
-         alt=""
-         aria-hidden="true"
-         width="1672" height="941">
-
-    <!-- Corner ornaments — IM Fell typographic symbols in crimson -->
-    <span class="site-hero__corner-ornament site-hero__corner-ornament--top-left"     aria-hidden="true">✦</span>
-    <span class="site-hero__corner-ornament site-hero__corner-ornament--top-right"    aria-hidden="true">✦</span>
-    <span class="site-hero__corner-ornament site-hero__corner-ornament--bottom-left"  aria-hidden="true">❧</span>
-    <span class="site-hero__corner-ornament site-hero__corner-ornament--bottom-right" aria-hidden="true">❧</span>
-
-    <!-- Name — sits above the illustration -->
-    <div class="site-hero__content site-hero__content--name">
-      <h1 class="site-hero__name">
-        Mark <span class="site-hero__name--accent">Baldwin</span>-Smith
-      </h1>
-    </div>
-
-    <!-- Central woodcut illustration -->
-    <figure class="site-hero__illustration-figure" aria-hidden="true">
-      <img class="site-hero__central-illustration"
-           src="images/hero/pilgrim-tree.png"
-           alt=""
-           width="1672" height="941">
-    </figure>
-
-    <!-- Epithet and motto — sits below the illustration -->
-    <div class="site-hero__content site-hero__content--epithet">
-      <p class="site-hero__epithet">Poet · Coder · Contemplative</p>
-      <p class="site-hero__motto"><em>Via Crucis, Via Lucis</em></p>
-    </div>
-
-    <!-- Scroll hint -->
-    <div class="site-hero__scroll-hint" aria-hidden="true">
-      <span class="site-hero__scroll-hint-text">descend</span>
-      <span class="site-hero__scroll-hint-line"></span>
-    </div>
-
-  </header>
-
-  <!-- ══ NAVIGATION ══ -->
-  <nav class="site-navigation" aria-label="Main navigation">
-    <a href="#about"   class="site-navigation__link">About</a>
-    <a href="#verse"   class="site-navigation__link">Verse</a>
-    <a href="#works"   class="site-navigation__link">Works</a>
-    <a href="#contact" class="site-navigation__link">Contact</a>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <nav aria-label="Library">
+    <a href="#top">Home</a>
+    <a href="#about">About</a>
+    <a href="#verse">Verse</a>
+    <a href="#works">Works</a>
+    <a href="tools.html">Tools</a>
+    <a href="#contact">Contact</a>
   </nav>
-
-  <div class="full-width-rule" aria-hidden="true"></div>
-
-  <main>
-
-    <!-- ══ BIOGRAPHY ══ -->
-    <section class="biography-section page-section section-vertical-padding reveal-on-scroll" id="about">
-      <div class="section-content-wrapper">
-
-        <div class="section-header-row reveal-on-scroll">
-          <div class="section-dividing-rule" aria-hidden="true"></div>
-          <h2>Concerning the Author</h2>
-          <div class="section-dividing-rule" aria-hidden="true"></div>
+  <main id="main" tabindex="-1">
+    <header class="front">
+      <div>
+        <p class="rubric">Mark Baldwin-Smith</p>
+        <h1>The Pilgrim’s <em>Library</em></h1>
+        <p class="calling">Poet · Coder · Contemplative</p>
+      </div>
+      <img src="plates/tree.webp" srcset="plates/tree-small.webp 800w, plates/tree.webp 1500w" sizes="(max-width: 850px) 92vw, (max-width: 1300px) 51vw, 665px" width="1500" height="844" fetchpriority="high" alt="A pilgrim with a staff stands beneath a great tree, a star shining through its branches.">
+      <div class="invitation">
+        <p>Offered freely, in the hope that something might be of use to a fellow pilgrim.</p>
+        <div class="links"><a href="#verse">Read a poem</a><a href="#works">Browse the works</a></div>
+      </div>
+    </header>
+    <section id="about">
+      <p class="rubric">I · About</p>
+      <h2>Concerning the Author</h2>
+      <div class="author">
+        <div>
+          <p class="initial">Mark Baldwin-Smith is a poet, coder, and creative artist living in Cambridge, UK, with a lifelong fascination with theology, philosophy, and science, particularly in the contested territory where they illuminate each other's blind spots.</p>
+          <p>Mark is a Christian of the Catholic tradition, with a deep love of contemplative prayer shaped by Carmelite, Hesychast, and Zen influences. While his faith is Trinitarian and Christ-centred, he is a student of humanity in all its wondrous varieties, and encounters the divine in beauty, love, and community wherever he finds it.</p>
+          <p>He studies psychology with the Open University and works behind a bar in Cambridge. The question of how to make a stranger feel at home follows him from the bar to the blank page.</p>
+          <a href="https://markbaldwin-smith.com">More about Mark →</a>
         </div>
-
-        <div class="biography-two-column-grid">
-
-          <!-- Main text -->
-          <div class="biography-section__text-column">
-            <p class="biography-section__paragraph biography-section__paragraph--with-drop-cap">
-              Mark Baldwin-Smith is a poet, coder, and creative artist living in Cambridge, UK, with a lifelong fascination with theology, philosophy, and science, particularly in the contested territory where they illuminate each other's blind spots.
-            </p>
-            <p class="biography-section__paragraph">
-              Mark is a Christian of the Catholic tradition, with a deep love of contemplative prayer shaped by Carmelite, Hesychast, and Zen influences. While his faith is Trinitarian and Christ-centred, he is a student of humanity in all its wondrous varieties, and encounters the divine in beauty, love, and community wherever he finds it.
-            </p>
-            <p class="biography-section__paragraph">
-              Here you will find the fruits of that long conversation: poems, theological essays, coding, and occasional syntheses of all three. Offered freely, in the hope that something might be of use to a fellow pilgrim.
-            </p>
-          </div>
-
-          <!-- Aside -->
-          <aside class="biography-section__aside reveal-on-scroll">
-            <img class="biography-section__wax-seal-image animation-wax-seal-breathe"
-                 src="images/decorative/wax-seal.png"
-                 alt="Wax seal monogram M.B.S."
-                 width="1254" height="1254">
-            <blockquote class="biography-section__pull-quote">
-              "Beauty will save the world."
-              <cite>— Dostoevsky</cite>
-            </blockquote>
-            <div class="ornament-divider" aria-hidden="true">✦ ✦ ✦</div>
-            <blockquote class="biography-section__pull-quote">
-              "The soul is that which can be touched by Being."
-              <cite>— Rowan Williams</cite>
-            </blockquote>
-            <div class="ornament-divider" aria-hidden="true">✦ ✦ ✦</div>
-            <blockquote class="biography-section__pull-quote">
-              "All shall be well, and all shall be well, and all manner of thing shall be well."
-              <cite>— Julian of Norwich</cite>
-            </blockquote>
-          </aside>
-
+        <aside>
+          <img src="plates/author.webp" width="640" height="427" alt="Woodcut of the author seated beside an open book" loading="lazy">
+          <blockquote>“All shall be well, and all shall be well, and all manner of thing shall be well.”</blockquote>
+          <p>Julian of Norwich</p>
+        </aside>
+      </div>
+    </section>
+    <section id="verse">
+      <p class="rubric">II · Verse</p>
+      <h2>Sweet Sophia, Holy Hokhmah</h2>
+      <div class="poem">
+        <img src="plates/wisdom.webp" width="760" height="1140" alt="Crowned Wisdom holds a lily and a book above seven pillars." loading="lazy">
+        <div>
+          <p><span>Sweet Sophia, Holy Hokhmah, Wisdom of old,</span> <span>By Your angels and prophets foretold.</span></p>
+          <p><span>Seven pillars, facets of the Spirit seven,</span> <span>And seven churches, Your body, Your leaven.</span></p>
+          <p><span>Your banquet table laid out, bread &amp; wine,</span> <span>A taste of promised communion, God mine.</span></p>
+          <p><span>Mother of the lost, Sister of the wise,</span> <span>Under Your loving wings, an eternal prize.</span></p>
+          <p><span>Womb of all creation, Source of all being,</span> <span>Sustainer of all life; the blind, seeing.</span></p>
+          <p><span>Lover of my soul, redeemer of my pain,</span> <span>Pained, Yourself, for loving again &amp; again.</span></p>
+          <p><span>Bringing all nations into Your embrace,</span> <span>Arms outstretched on a cross, in my place.</span></p>
+          <p><span>Made flesh by our mother, the Holy Grail,</span> <span>Virgin foretold, who witnessed every nail.</span></p>
+          <p><span>Her loving pains and Yours are made ours,</span> <span>In eternal love, a garden of many flowers.</span></p>
+          <p><i>— Mark Baldwin-Smith</i></p>
+          <a href="https://thegoldenthread.garden/">Read The Golden Thread →</a>
         </div>
       </div>
     </section>
-
-    <!-- ══ FOLIO ORNAMENT ══ -->
-    <div class="full-width-rule" aria-hidden="true"></div>
-    <figure class="folio-ornament-figure" aria-hidden="true">
-      <img src="images/decorative/folio-ornament-works.png"
-           alt=""
-           class="folio-ornament-image"
-           loading="lazy"
-           width="1824" height="862">
-    </figure>
-
-    <!-- ══ FEATURED POEM ══ -->
-    <div class="full-width-rule" aria-hidden="true"></div>
-    <section class="featured-poem-section page-section section-vertical-padding" id="verse">
-      <div class="section-content-wrapper">
-
-        <div class="section-header-row reveal-on-scroll">
-          <div class="section-dividing-rule" aria-hidden="true"></div>
-          <h2>Sweet Sophia,<br class="mobile-break"> Holy Hokhmah</h2>
-          <div class="section-dividing-rule" aria-hidden="true"></div>
-        </div>
-
-        <div class="featured-poem__layout">
-
-          <figure class="featured-poem__image-figure reveal-on-scroll">
-            <img class="featured-poem__image"
-                 src="images/works/sweet-sophia-card.png"
-                 alt="Sweet Sophia, Holy Hokhmah — an illuminated illustration"
-                 loading="lazy"
-                 width="1024" height="1536">
-          </figure>
-
-          <div class="featured-poem__verse reveal-on-scroll">
-            <p class="featured-poem__stanza featured-poem__stanza--first">
-              Sweet Sophia, Holy Hokhmah, Wisdom of old,<br>
-              By Your angels and prophets foretold.
-            </p>
-            <p class="featured-poem__stanza">
-              Seven pillars, facets of the Spirit seven,<br>
-              And seven churches, Your body, Your leaven.
-            </p>
-            <p class="featured-poem__stanza">
-              Your banquet table laid out, bread &amp; wine,<br>
-              A taste of promised communion, God mine.
-            </p>
-            <p class="featured-poem__stanza">
-              Mother of the lost, Sister of the wise,<br>
-              Under Your loving wings, an eternal prize.
-            </p>
-            <p class="featured-poem__stanza">
-              Womb of all creation, Source of all being,<br>
-              Sustainer of all life; the blind, seeing.
-            </p>
-            <p class="featured-poem__stanza">
-              Lover of my soul, redeemer of my pain,<br>
-              Pained, Yourself, for loving again &amp; again.
-            </p>
-            <p class="featured-poem__stanza">
-              Bringing all nations into Your embrace,<br>
-              Arms outstretched on a cross, in my place.
-            </p>
-            <p class="featured-poem__stanza">
-              Made flesh by our mother, the Holy Grail,<br>
-              Virgin foretold, who witnessed every nail.
-            </p>
-            <p class="featured-poem__stanza">
-              Her loving pains and Yours are made ours,<br>
-              In eternal love, a garden of many flowers.
-            </p>
-            <p class="featured-poem__attribution">— Mark Baldwin-Smith</p>
-            <p class="featured-poem__collection-link">
-              <a href="https://mbaldwinsmith.github.io/the_golden_thread/" target="_blank" rel="noopener noreferrer">Read the full collection →</a>
-            </p>
-          </div>
-
-        </div>
+    <section id="works">
+      <p class="rubric">III · Catalogue</p>
+      <h2>Works &amp; Writings</h2>
+      <p class="intro">Poems, theological essays and code, sometimes all three in the same work.</p>
+      <div class="shelves">
+        <article>
+          <img src="plates/thread.webp" width="600" height="400" alt="" loading="lazy">
+          <h3><a href="https://thegoldenthread.garden/">The Golden Thread →</a></h3>
+          <p>Follow a thread through a garden of thirteen poems, from exile to communion.</p>
+        </article>
+        <article>
+          <img src="plates/essays.webp" width="600" height="400" alt="" loading="lazy">
+          <h3><a href="https://www.empyreum.live/">Empyreum →</a></h3>
+          <p>Trace a passage of Scripture through a constellation of people, places and readings from the Church Fathers.</p>
+        </article>
+        <article>
+          <img src="plates/prayer.webp" width="600" height="400" alt="" loading="lazy">
+          <h3><a href="tools.html">Pilgrim Tools →</a></h3>
+          <p>Pray the Angelus, chant the Rosary or begin a rule of life.</p>
+        </article>
+        <article>
+          <img src="plates/poetry.webp" width="600" height="400" alt="" loading="lazy">
+          <h3><a href="https://substack.com/@markbaldwinsmith">Essays &amp; Theology →</a></h3>
+          <p>Read Mark’s essays on contemplation, hospitality and the life of prayer on Substack.</p>
+        </article>
+        <article>
+          <img src="plates/codex.webp" width="600" height="450" alt="" loading="lazy">
+          <h3><a href="https://mbaldwinsmith.github.io/kerygma_codex/">Kerygma Codex →</a></h3>
+          <p>Explore a Christian language for speaking gently about trauma, healing and spiritual formation.</p>
+        </article>
+        <article>
+          <div class="gold"><img src="plates/seal.webp" width="180" height="180" alt="" loading="lazy"></div>
+          <h3><a href="https://mbaldwinsmith.github.io/aurum-cordis/">Aurum Cordis →</a></h3>
+          <p>Follow the soul’s transformation through the four stages of the alchemist’s Great Work.</p>
+        </article>
       </div>
+      <div class="links"><a href="https://github.com/mbaldwinsmith">Explore Mark’s code on GitHub →</a></div>
     </section>
-
-    <!-- ══ WORKS ══ -->
-    <section class="works-section page-section section-vertical-padding" id="works">
-      <div class="section-content-wrapper">
-
-        <div class="section-header-row reveal-on-scroll">
-          <div class="section-dividing-rule" aria-hidden="true"></div>
-          <h2>Works &amp; Writings</h2>
-          <div class="section-dividing-rule" aria-hidden="true"></div>
-        </div>
-
-        <div class="works-section__grid">
-
-          <!-- Card 1 — About Me -->
-          <article class="project-card reveal-on-scroll card-stagger-delay-1">
-            <a href="https://markbaldwin-smith.com" class="project-card__link-wrapper" target="_blank" rel="noopener noreferrer">
-              <figure class="project-card__image-figure">
-                <img class="project-card__image"
-                     src="images/decorative/manuscript-portrait.png"
-                     alt="Portrait of Mark Baldwin-Smith"
-                     loading="lazy"
-                     width="1536" height="1024">
-              </figure>
-              <h3 class="project-card__title">About Me</h3>
-              <p class="project-card__description">Professional profile and creative practice — theologian, poet, and contemplative practitioner.</p>
-              <span class="project-card__link-hint">Visit <span aria-hidden="true">→</span></span>
-            </a>
-          </article>
-
-          <!-- Card 2 — The Golden Thread -->
-          <article class="project-card reveal-on-scroll card-stagger-delay-2">
-            <a href="https://mbaldwinsmith.github.io/the_golden_thread/" class="project-card__link-wrapper" target="_blank" rel="noopener noreferrer">
-              <figure class="project-card__image-figure">
-                <img class="project-card__image"
-                     src="images/works/golden-thread-card.png"
-                     alt="The Golden Thread — thirteen poems"
-                     loading="lazy"
-                     width="1536" height="1024">
-              </figure>
-              <h3 class="project-card__title">The Golden Thread</h3>
-              <p class="project-card__description">Thirteen poems. One journey. Follow the thread.</p>
-              <span class="project-card__link-hint">Visit <span aria-hidden="true">→</span></span>
-            </a>
-          </article>
-
-          <!-- Card 3 — The Kerygma Codex -->
-          <article class="project-card reveal-on-scroll card-stagger-delay-3">
-            <a href="https://mbaldwinsmith.github.io/kerygma_codex/" class="project-card__link-wrapper" target="_blank" rel="noopener noreferrer">
-              <figure class="project-card__image-figure">
-                <img class="project-card__image"
-                     src="images/works/kerygma-codex-card.png"
-                     alt="Kerygma Codex — theological writing"
-                     loading="lazy"
-                     width="1448" height="1086">
-              </figure>
-              <h3 class="project-card__title">Kerygma Codex</h3>
-              <p class="project-card__description">A gentle, trauma-aware Christian grammar for spiritual healing, formation, and coherence repair.</p>
-              <span class="project-card__link-hint">Visit <span aria-hidden="true">→</span></span>
-            </a>
-          </article>
-
-          <!-- Card 4 — Aurum Cordis -->
-          <article class="project-card reveal-on-scroll card-stagger-delay-4">
-            <a href="https://mbaldwinsmith.github.io/aurum-cordis/" class="project-card__link-wrapper" target="_blank" rel="noopener noreferrer">
-              <figure class="project-card__image-figure">
-                <img class="project-card__image"
-                     src="images/works/poetry-chapbook-card.png"
-                     alt="Aurum Cordis — the Opus Magnum as Christian Way"
-                     loading="lazy"
-                     width="1536" height="1024">
-              </figure>
-              <h3 class="project-card__title">Aurum Cordis</h3>
-              <p class="project-card__description">The Opus Magnum as Christian Way: Alchemy, Theology, and the Soul's Transformation.</p>
-              <span class="project-card__link-hint">Visit <span aria-hidden="true">→</span></span>
-            </a>
-          </article>
-
-          <!-- Card 5 — Essays & Theology -->
-          <article class="project-card reveal-on-scroll card-stagger-delay-5">
-            <a href="https://substack.com/@markbaldwinsmith" class="project-card__link-wrapper" target="_blank" rel="noopener noreferrer">
-              <figure class="project-card__image-figure">
-                <img class="project-card__image"
-                     src="images/works/essays-theology-card.png"
-                     alt="Essays and Theology — Substack writings"
-                     loading="lazy"
-                     width="1536" height="1024">
-              </figure>
-              <h3 class="project-card__title">Essays &amp; Theology</h3>
-              <p class="project-card__description">Theological essays published on Substack. On scripture, liturgy, mysticism, and the life of prayer in the Anglican Catholic tradition.</p>
-              <span class="project-card__link-hint">Visit <span aria-hidden="true">→</span></span>
-            </a>
-          </article>
-
-          <!-- Card 6 — Pilgrim Tools -->
-          <article class="project-card reveal-on-scroll card-stagger-delay-6">
-            <a href="/tools.html" class="project-card__link-wrapper">
-              <figure class="project-card__image-figure">
-                <img class="project-card__image"
-                     src="images/works/community-vision-card.png"
-                     alt="Pilgrim Tools — devotional aids for the journey of prayer"
-                     loading="lazy"
-                     width="1536" height="1024">
-              </figure>
-              <h3 class="project-card__title">Pilgrim Tools</h3>
-              <p class="project-card__description">Devotional aids for the journey of prayer — consecration prayers, the Angelus, novenas, and a rule of life.</p>
-              <span class="project-card__link-hint">Visit <span aria-hidden="true">→</span></span>
-            </a>
-          </article>
-
-        </div>
-      </div>
+    <section id="contact">
+      <p class="rubric">IV · Contact</p>
+      <h2>Correspondence</h2>
+      <img src="plates/seal.webp" width="180" height="180" alt="" loading="lazy">
+      <p class="intro">If something here has moved you, or if you wish to discuss theology, commission a piece, or simply correspond — I would be glad to hear from you.</p>
+      <div class="links"><a href="mailto:mb110413@gmail.com">Email Mark</a><a href="https://substack.com/@markbaldwinsmith">Substack</a><a href="https://github.com/mbaldwinsmith">GitHub</a></div>
     </section>
-
-    <!-- ══ CONTACT ══ -->
-    <div class="full-width-rule" aria-hidden="true"></div>
-    <section class="contact-section page-section section-vertical-padding reveal-on-scroll" id="contact">
-      <div class="section-content-wrapper">
-
-        <div class="section-header-row reveal-on-scroll">
-          <div class="section-dividing-rule" aria-hidden="true"></div>
-          <h2>Correspondence</h2>
-          <div class="section-dividing-rule" aria-hidden="true"></div>
-        </div>
-
-        <p class="contact-section__intro-text reveal-on-scroll">
-          If something here has moved you, or if you wish to discuss theology,<br>
-          commission a piece, or simply correspond — I would be glad to hear from you.
-        </p>
-
-        <nav class="contact-section__links-row reveal-on-scroll" aria-label="Contact and social links">
-          <a href="mailto:mb110413@gmail.com" class="contact-link">Post a Letter</a>
-          <a href="https://substack.com/@markbaldwinsmith" class="contact-link" target="_blank" rel="noopener noreferrer">Substack</a>
-          <a href="https://github.com/mbaldwinsmith" class="contact-link" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </nav>
-
-        <figure class="colophon-ornament-figure reveal-on-scroll" aria-hidden="true">
-          <img src="images/decorative/colophon-ornament.png"
-               alt=""
-               class="colophon-ornament-image"
-               loading="lazy"
-               width="1254" height="1254">
-        </figure>
-
-      </div>
-    </section>
-
   </main>
-
-  <!-- ══ FOOTER ══ -->
-  <footer class="site-footer">
-    <div class="site-footer__content">
-      <p class="site-footer__name-line">Mark Baldwin-Smith</p>
-      <p class="site-footer__motto"><em>Via Crucis, Via Lucis</em></p>
-      <p class="site-footer__made-line">Made with ink &amp; intention · England</p>
-      <p class="site-footer__copyright">
-        <small>&copy; <span id="footer-current-year"></span> Mark Baldwin-Smith. All rights reserved.</small>
-      </p>
-    </div>
+  <footer>
+    <a href="#top">Back to the top ↑</a>
+    <p>© Mark Baldwin-Smith · Cambridge, England</p>
+    <i lang="la">Via Crucis, Via Lucis</i>
   </footer>
-
-  <!-- Inline: set footer year without a network round-trip -->
-  <script>
-    document.getElementById('footer-current-year').textContent = new Date().getFullYear();
-  </script>
-
-  <script src="js/scroll-reveal.js" defer></script>
-  <script src="js/navigation-behaviour.js" defer></script>
-  <script src="js/hero-animation.js" defer></script>
-
 </body>
 </html>
