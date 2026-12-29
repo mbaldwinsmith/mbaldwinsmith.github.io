@@ -47,7 +47,6 @@ If you’re new here, [read a poem](https://mbaldwinsmith.github.io/#verse), [ex
 | Live site | What you’ll find | Repository |
 | --- | --- | --- |
 | [Armok’s Chronicle](https://mbaldwinsmith.github.io/armoks-chronicle/) | Explore the people, places and unlikely histories of a world generated in *Dwarf Fortress*. | [Code](https://github.com/mbaldwinsmith/armoks-chronicle) |
-| [Bounty Board](https://mbaldwinsmith.github.io/bounty-board/) | Turn a to-do list into quests for the Everyday Adventurers’ Guild. | [Code](https://github.com/mbaldwinsmith/bounty-board) |
 | [Markdown Editor](https://mbaldwinsmith.github.io/markdownEditor/) | A lightweight editor I built for my own writing. | [Code](https://github.com/mbaldwinsmith/markdownEditor) |
 | [The Pilgrim’s Library](https://mbaldwinsmith.github.io/) | This little woodcut library, home to my verse, writings and code. | [Code](https://github.com/mbaldwinsmith/mbaldwinsmith.github.io) |
 
